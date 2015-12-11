@@ -1,0 +1,7 @@
+# Tanny 1.1
+
+Though Tanny didn't manage to get the the starting line in 2015, many things went right. At the top of that list neither the power nor electronic bay leaked!
+
+In testing it was incredibly controllable, far more than any competitor. It was designed for wind and waves so the harsh conditions were not an issue. It was one of two entries with full submersion capability.  
+ 
+Key items to address are many. The jaw would drop the float with little encouragement. The wind prevented the PFI from lighting. The winning entry has speed on its side, such that we would probably have taken second on that challenge. Submersion was not assured, due to the distance to the dive location.  aesthetics (the ugly antenna) and reliability. With a lesser antenna we will need to go to an antonymous dive. Going autonomous means we could upgrade from the 27 MHz AM remote to a UHF unit since we no longer need to stay in contact while submerged.
