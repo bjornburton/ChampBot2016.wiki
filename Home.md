@@ -7,6 +7,6 @@ In testing it was incredibly controllable, far more than any competitor. It was 
  
 Key items to address are many. At the top of the list is H-Bridge reliability. To this end on of the H-bridges has been rebuilt using premium parts. The jaw would drop the float with little encouragement. The wind prevented the PFI from lighting. The winning entry has speed on its side, such that we would probably have taken second on that challenge. Submersion was not assured, due to the distance to the dive location.  Aesthetics (the ugly antenna in particular) is to be addressed. With a lesser antenna we will need to go to an antonymous dive. Going autonomous means we could upgrade from the 27 MHz AM remote to a UHF unit since we no longer need to stay in contact while submerged.
 
-This time the design documents will be developed in this Wiki. As before, code will be in the Literate style and, of course, git will be the source-control.
+The design documents may be developed in this Wiki, if it doesn't get to cumbersome. As before, code will be in the Literate style and, of course, git will be the source-control. For the Literate tool we may stick with cweb unless Nuweb looks like it can do better. Of the 40 or so Literate tools, those two have the most going for them. 
 
 [[Back to Tanny 2015|https://github.com/bjornburton/champbot/wiki]]
