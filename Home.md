@@ -1,3 +1,4 @@
-[[Overview]]
-[[Journal]]
-[[Dive Control]]
+* [[Overview]|Project Overview]
+* [[Software]]
+* [[Journal]]
+* [[Dive Control]]
