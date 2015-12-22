@@ -1,0 +1,1 @@
+The jaw needs one tooth to secure the float until the jaw is fully open.
