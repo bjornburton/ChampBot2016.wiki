@@ -1,4 +1,13 @@
+# TOC
 * [[Project Overview|Overview]]
 * [[Software]]
 * [[Journal]]
-* [[Dive Control]]
+* {Design Features}
+   * [[Dive Control]]
+   * [[Hidden Antenna]]
+   * [[Enhanced H-Bridge]]
+   * [[Projected Flame Igniter|PFI]]
+   * [[Tooth]]
+   * [[Hydrodynamics]]
+   * [[Drive Seals]]
+* [[key Suppliers|https://github.com/bjornburton/champbot/wiki/key-Suppliers'--Links]]
