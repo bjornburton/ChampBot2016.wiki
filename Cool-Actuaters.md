@@ -1,0 +1,1 @@
+The actuators don't like to hold long. Use full-current to contract but PWM to hold.  
