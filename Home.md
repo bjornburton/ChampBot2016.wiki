@@ -11,4 +11,4 @@
    * [[Cool Actuaters]]
    * [[Hydrodynamics]]
    * [[Drive Unit Seal]]
-* [[key Suppliers|https://github.com/bjornburton/champbot/wiki/key-Suppliers'--Links]]
+* [[Key Suppliers|https://github.com/bjornburton/champbot/wiki/key-Suppliers'--Links]]
