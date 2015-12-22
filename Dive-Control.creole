@@ -1,5 +1,5 @@
 * Remote Initiate dive
-* Hold depth
+* [[Hold depth]]
 * Auto-surface
 * Remote Terminate dive and surface
 * Use Propulsion computer?
