@@ -1,1 +1,1 @@
-This needs to work in heavy wind.
+This needs to work in heavy wind. A more efficient spark unit. Pre-burner. Ignition with mouth closed maybe. 
