@@ -1,0 +1,1 @@
+This will be a tail section to minimise separation and resulting wake. It may include a nose section and hydrofoils too.
