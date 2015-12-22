@@ -10,5 +10,5 @@
    * [[Tooth]]
    * [[Cool Actuaters]]
    * [[Hydrodynamics]]
-   * [[Drive Seals]]
+   * [[Drive Unit Seal]]
 * [[key Suppliers|https://github.com/bjornburton/champbot/wiki/key-Suppliers'--Links]]
