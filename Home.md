@@ -8,6 +8,7 @@
    * [[Enhanced H-Bridge]]
    * [[Projected Flame Igniter|PFI]]
    * [[Tooth]]
+   * [[Cool Actuaters]]
    * [[Hydrodynamics]]
    * [[Drive Seals]]
 * [[key Suppliers|https://github.com/bjornburton/champbot/wiki/key-Suppliers'--Links]]
