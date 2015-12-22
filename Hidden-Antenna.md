@@ -1,0 +1,1 @@
+For cost reasons we will probably stay with the 27 MHz remote. The antenna will be moved to the neck. Foam-insulated and sealed RG-59 of as much length as is reasonable.
