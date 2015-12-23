@@ -12,7 +12,7 @@ Drive a loop using an interrupt.
 While cancelled, keep the integrator at zero.
 When running, sample, get difference.
 Generate a proportional output from that difference, with guards.
-Sum the differences and multiply by I for integral part, with guards.
+Sum the differences and multiply by I for integral part, with guards and minding the &epsilon;.
 Sum the proportional and integral and multiply by P, with yet more guards.
 The guards here will ensure 0 to -100% thrust.
 
