@@ -15,5 +15,5 @@ Generate a proportional output from that difference, with guards.
 Sum the multiply the difference by the I factor and sum when greater than &epsilon; for the integral part, with guards.
 That artificial &epsilon; limit will provide an integral dead-band to prevent hunting.
 Sum the proportional and integral and multiply by P, with yet more guards.
-The guards here will ensure 0 to &minus; 100% thrust.
+The guards here will ensure 0 to &minus;100% thrust.
 
