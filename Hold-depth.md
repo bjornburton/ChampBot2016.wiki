@@ -10,9 +10,9 @@ Direction will be reverse only, so that the drive-boom does not move to drive-or
 Come up with guesses for the P and I and &epsilon; factors.
 Drive a loop using an interrupt.
 While cancelled, keep the integrator at zero for a low-bump transfer.
-When running, sample and get difference for the error.
+When running, sample and get the difference for the error.
 Generate a proportional output from that difference, with guards.
-Sum the multiply the difference by the I factor and sum when greater than &epsilon; for the integral part, with guards.
+Multiply the difference by the I factor and sum when greater than &epsilon; for the integral part, with guards.
 That artificial &epsilon; limit will provide an integral dead-band to prevent hunting.
 Sum the proportional and integral and multiply by P, with yet more guards.
 The guards here will ensure 0 to &minus;100% thrust.
