@@ -1,7 +1,9 @@
 Holding at a certain depth requires knowing the present depth and, in terms of that present depth, the desired depth. The difference between those two can feed a PI loop which can vary the down-thrust as needed.   
 
 # Sensing  
-For sensing depth we can monitor water pressure. 1 m is about 9.8 kPa in fresh water so the pressure is pretty low. We purchased a 5 psi (34 kPa) [[Transducer]] for $27. It looks like a Honeywell clone and should be ratio-metric. At ambient it sits at about 0.5 V. Ideally is will be an absolute sensor, but that's not clear yet. Surfaced should come out to about 0.8 Volts and submerged about 1.3 Volts. Without any gain, that's more than 100 counts from the ADC, ~1.25 cm each, and should be easy enough to work with.
+For sensing depth we can monitor water pressure. 1 m is about 9.8 kPa in fresh water so the pressure is pretty low. We purchased a 5 psi (34 kPa) [[Transducer]] for $27. It looks like a Honeywell clone and should be ratio-metric. At ambient it sits at about 0.5 V. Ideally is will be an absolute sensor, but that's not clear yet. Surfaced should come out to about 0.8 Volts and submerged about 1.3 Volts. 
+The AtMega328 has a 10 bit ADC for 1024 counts making roughly 5 mV/count.
+Without any gain, that's more than 100 counts from the ADC, ~1.25 cm each, and should be easy enough to work with.
 
 # Output  
 Direction will be reverse only, so that the drive-boom does not move to drive-orientation. 
