@@ -1,4 +1,6 @@
-Holding at a certain depth requires knowing the present depth and, in terms of that present depth, the desired depth. The difference between those two can feed a PI loop which can vary the down-thrust as needed.   
+Holding at a certain depth requires knowing the present depth and, in terms of that present depth, the desired depth. The difference between those two can feed a PI loop which can vary the down-thrust as needed.
+
+In dive mode the usual drive-inhibit must be suspended.
 
 # Sensing  
 For sensing depth we can monitor water pressure. 1 m is about 9.8 kPa in fresh water so the pressure is pretty low. We purchased a 5 psi (34 kPa) [[Transducer]] for $27. It looks like a Honeywell clone and should be ratio-metric. At ambient it sits at about 0.5 V. Ideally is will be an absolute sensor, but that's not clear yet. Surfaced should come out to about 0.8 Volts and submerged about 1.3 Volts. 
