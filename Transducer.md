@@ -1,6 +1,6 @@
 
 Make: UNKNOWN
-P/N: YF1512
+P/N: YF1512  
 Looks like a Honeywell part
 
 ## Literature  
