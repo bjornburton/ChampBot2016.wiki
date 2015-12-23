@@ -1,6 +1,5 @@
 * [[Remote Initiate/Terminate dive]]
 * [[Hold depth]]
 * [[Auto-surface]]
-* Use Propulsion computer?
-* Enhance Propulsion computer?
+* [[Dive Computer]]
 
