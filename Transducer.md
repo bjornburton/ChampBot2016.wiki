@@ -1,7 +1,9 @@
 
 Make: UNKNOWN
 P/N: YF1512  
-Looks like a Honeywell part
+Looks like a Honeywell PX2 part, except Honeywell doesn't seem to offer a 5 psi version.
+The connector is a three contact Delphi Metri-Pack 150.
+With IP67 it is probably Absolute reading.
 
 ## Literature  
 Input:  5 PSI (Other ranges need please check HERE)  
