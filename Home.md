@@ -1,5 +1,6 @@
 # TOC
 * [[Project Overview|Overview]]
+   * [[To Do]]
 * [[Software]]
 * [[Journal]]
 * {Design Features}
@@ -8,7 +9,7 @@
    * [[Enhanced H-Bridge]]
    * [[Projected Flame Igniter|PFI]]
    * [[Tooth]]
-   * [[Cool Actuaters]]
+   * [[Cool Actuators]]
    * [[Hydrodynamics]]
    * [[Drive Unit Seal]]
 * [[Key Suppliers|https://github.com/bjornburton/champbot/wiki/key-Suppliers'--Links]]
