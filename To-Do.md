@@ -3,3 +3,7 @@
 * [[Repair fuel actuator]] (50%)
 * [[Build wake minimizing tail]]
 * [[Mount RX]]
+* [[Add butane evaporator fin]]
+* [[Repair counterpoise bracket]]
+* [[Construct PFI horn]]
+* [[Replace butane fitting]] 
