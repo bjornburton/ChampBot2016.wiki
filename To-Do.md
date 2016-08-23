@@ -5,5 +5,5 @@
 * [[Mount RX]]
 * [[Add butane evaporator fin]]
 * [[Repair counterpoise bracket]]
-* [[Construct PFI horn]]
+* [[Projected Flame Igniter repair]]
 * [[Replace butane fitting]] 
