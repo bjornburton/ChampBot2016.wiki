@@ -2,8 +2,10 @@
 * [[Repair H-Bridge]] (Done)
 * [[Repair fuel actuator]] (50%)
 * [[Build wake minimizing tail]]
+* [[Consider Foils?]]
 * [[Mount RX]] (80%)
-* [[Drive seals]] (Done)
+* [[Drive Unit Seal]] (Done)
 * [[Repair counterpoise bracket]]
 * [[Projected Flame Igniter repair]]
-* [[Replace butane fitting]] 
+* [[Replace butane fitting]]
+* [[Depth Sensor Profile & install]]
