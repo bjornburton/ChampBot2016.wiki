@@ -1,31 +1,30 @@
-This YF1512 failed testing!
+The original YF1512 failed testing so this is the replacement from http://www.ebay.com/usr/renbusan?_trksid=p2047675.l2559
 
+A: GND
+B: V+
+C: Vout
 
-Make: UNKNOWN
-P/N: YF1512  
-Looks like a Honeywell PX2 part, except Honeywell doesn't seem to offer a 5 psi version.
+It came with a short cable but the wire was too thick so a new harness was made.
+A 4 position Molex C-Grid is on the other end.
+1: Vout (White)
+2: V+ (Red)
+3: nc
+4: GND (Black)
+
+Looks like a Honeywell PX2 or PX3 part, except Honeywell doesn't seem to offer a 5 psi version.
 The connector is a three contact Delphi Metri-Pack 150.
 With IP67 it is probably Absolute reading.
 
-## Literature  
-Input:  5 PSI (Other ranges need please check HERE)  
-Output: 0.5-4.5V linear voltage output.  
-Accuracy :+/-1%FS  
-Wiring Connector: Packard plug-in unit is included  
-Port thread:1/8 NPT  
-Wire : 30cm  
-Material  :316L Stainless Steel  
-Works for oil, fuel, water air pressure all air or liquid which can compatible 316L stainless steel, can be used in oil tank, gas tank,etc.  
-Work Temperature  : -40~125 C;  
-Protect Level: IP67  
-Load Resistance: ≤((supply power-6.5V/0.02A)Ω  
-Long-term stability:  less than 0.2%FS/year  
-Temperature Effect on Zero: Typical:0.02%FS/ºC; Maximum:0.05%FS/ºC  
-Temperature Effect on Sensitivity: Typical:0.02%FS/ºC; Maximum:0.05%FS/ºC  
-Shock Resistance: 100g;  
-Anti-Shock: ≤+/-0.01%FS(X,Y,Z axes, 200Hz/g)  
-Response Time: ≤2ms  
-Insulation Resistance: >100mΩ  500VDC  
-Electromagnetism Compatibility: EN50051-1  
-Certificates : CE Certificate  
+
+Input: 0-5 psi.
+Output: 0.5V – 4.5V linear voltage output.0 psi outputs 0.5V, 2.5 psi outputs 2.5V, 5 psi outputs 4.5V.
+Works for oil, fuel, water or air pressure. Can be used in oil tank, gas tank, etc.
+Accuracy: within 1.5% of reading (full scale).
+Current draw: less than 4 mA.
+Burst (over or max pressure) pressure: minimum 100 psi.
+Thread: 1/8”-27 NPT. (see our fitting set for other thread size below).
+Wiring connector: water sealed quick disconnect.  Mating connector and wire harness (pigtail) is included.
+Wiring: Red for +5V.  Black for ground.  Blue for signal output.
+Our material is using top of line 316 stainless steel (not 304) and high temperature auto-graded plastic.
+This is a high quality pressure sender, with ceramic pressure chip sensor inside.
 
