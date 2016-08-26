@@ -1,15 +1,15 @@
 The original YF1512 failed testing so this is the replacement from http://www.ebay.com/usr/renbusan?_trksid=p2047675.l2559
 
-A: GND
-B: V+
-C: Vout
+ * A: GND
+ * B: V+
+ * C: Vout
 
 It came with a short cable but the wire was too thick so a new harness was made.
 A 4 position Molex C-Grid is on the other end.
-1: Vout (White)
-2: V+ (Red)
-3: nc
-4: GND (Black)
+ * 1: Vout (White)
+ * 2: V+ (Red)
+ * 3: nc
+ * 4: GND (Black)
 
 Looks like a Honeywell PX2 or PX3 part, except Honeywell doesn't seem to offer a 5 psi version.
 The connector is a three contact Delphi Metri-Pack 150.
