@@ -4,3 +4,6 @@
  * [[Journal 2016 08 18]]
  * [[Journal 2016 08 19]]
  * [[Journal 2016 08 25]]
+ * [[Journal 2016 08 27]]
+ * [[Journal 2016 08 28]]
+ * [[Journal 2016 08 29]]
