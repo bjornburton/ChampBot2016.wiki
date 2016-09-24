@@ -1,2 +1,2 @@
-Needs a new tube seal.
-Could be integrated into a better evaporator.
+New tube is made of a high durometer Viton for great physical stability.
+Other hose is Tygon.
