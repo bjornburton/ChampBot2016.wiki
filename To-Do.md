@@ -1,11 +1,10 @@
 * [[Find remote with a short antenna]] (Done)
 * [[Repair H-Bridge]] (Done)
-* [[Repair fuel actuator]] (50%)
-* [[Build wake minimizing tail]]
-* [[Consider Foils?]]
-* [[Mount RX]] (80%)
+* [[Repair fuel actuator]] (Done)
+* [[Mount RX]] (Done)
 * [[Drive Unit Seal]] (Done)
-* [[Repair counterpoise bracket]]
-* [[Projected Flame Igniter repair]]
-* [[Replace butane fitting]]
-* [[Depth Sensor Profile & install]]
+* [[Repair counterpoise bracket]] (Done)
+* [[Projected Flame Igniter repair]] (Done)
+* [[Replace butane fitting]] (Done)
+* [[Depth Sensor Profile & install]] (Done)
+* [[New main switching regulator]] (Done)
