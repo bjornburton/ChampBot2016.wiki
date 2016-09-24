@@ -8,8 +8,8 @@ Don't stop counting unless submersion mode is cancelled.
 The timers can be on an interrupt loop.
 
 Cancel for these reasons:  
-1. Once 10 seconds of submersion has been counted.  
-2. If an attempted submersion takes more than 10 seconds.  
+1. Once 15 seconds of submersion has been counted.  
+2. If an attempted submersion takes more than 20 seconds.  
 3. If [[terminated remotely|Remote Initiate Terminate dive]]
 
 
