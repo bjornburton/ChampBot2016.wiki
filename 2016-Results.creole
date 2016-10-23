@@ -7,7 +7,7 @@ The list is not yet in point order since the points aren't yet available.
 |=Place|=Team|=Design|=Time|=Other|=Total|
 |1st|[[iBots|http://rutlandarearobotics.org]]|||||
 |2nd|Team Burton's Tanny|||||
-|3rd|Rutland Area Robotics|||||
+|3rd|[[Rutland Area Robotics|http://rutlandarearobotics.org/]]|||||
 |unk|[[Greater Lakewood Champbot's Scorch|https://twitter.com/paulhinesuvm/status/780394032505782272]]|||||
 |unk|Team Jadus|||||
 |unk|[[Robots 4 Kids/Braun|http://www.r4k2.com/]]|||||
