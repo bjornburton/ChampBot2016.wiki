@@ -1,7 +1,7 @@
 
 For 2016, after 23 //long// days, the Champlain Maker Faire finally released that we came in second! Yeah!
 Here are the 2016 ChampBot Challenge results so far.
-The list is not yet in point order since the points aren't yet available.
+The list is not yet in point order since I don't have that data just yet.
 
 
 |=Place|=Team|=Design|=Time|=Other|=Total|
