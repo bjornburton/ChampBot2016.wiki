@@ -5,7 +5,7 @@ The list is not yet in point order since I don't have that data just yet.
 
 
 |=Place|=Team|=Design|=Time|=Other|=Total|
-|1st|[[iBots|http://rutlandarearobotics.org]]|||||
+|**1st**|[[iBots|http://rutlandarearobotics.org]]|||||
 |2nd|[[Team Burton's Tanny|http://bjornburton.github.io/champbot/]]|||||
 |3rd|[[Rutland Area Robotics|http://rutlandarearobotics.org/]]|||||
 |unk|[[Greater Lakewood Champbot's Scorch|https://www.youtube.com/watch?v=oII5xTu2tKs]]|||||
